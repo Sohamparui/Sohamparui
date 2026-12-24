@@ -1,6 +1,6 @@
 # Soham Parui
 
-5th-semester B.Tech Information Technology student at MCKV Institute of Engineering (Howrah, West Bengal) building backend systems, real-time web/mobile apps, and applied AI services. Focused on off-campus software, backend, cloud/DevOps, and AI engineering internships.
+6th-semester B.Tech Information Technology student at MCKV Institute of Engineering (Howrah, West Bengal) building backend systems, real-time web/mobile apps, and applied AI services. Focused on off-campus software, backend, cloud/DevOps, and AI engineering internships.
 
 ## Flagship Work
 
