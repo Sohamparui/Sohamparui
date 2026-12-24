@@ -23,10 +23,10 @@ Backend and applied AI engineer based in Howrah, West Bengal (B.Tech IT, MCKVIE)
 
 ## Off the Keyboard
 
-Indian football, cricket, general sports, `#07`, and $\pi \approx 3.14159$.
+Indian football, cricket,sports, `#07`, and $\pi \approx 3.14159$.
 
 ## Links
 
 - GitHub: [github.com/Sohamparui](https://github.com/Sohamparui)
 - LinkedIn: [linkedin.com/in/sohamparui](https://linkedin.com/in/sohamparui)
-- X: [@Sohamparui](https://x.com/Sohamparui)
+- X: [@SohamP_07](https://x.com/SohamP_07)
